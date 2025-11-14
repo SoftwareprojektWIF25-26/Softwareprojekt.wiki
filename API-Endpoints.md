@@ -10,7 +10,7 @@
 
 * GET /api/dashboard/:projectId - Projekt-Dashboard
 * GET /api/dashboard/:projectId/timeline - Timeline/Gantt
-* PATCH /api/dashboard/tasks/:taskId/status - Task-Status
-* PATCH /api/dashboard/:projectId/status - Projekt-Status
-* PATCH /api/dashboard/:projectId/template-phase/:phase/status - Template-Phase
+* PATCH /api/dashboard/tasks/:taskId/status - Task-Status anpassen
+* PATCH /api/dashboard/:projectId/status - Projekt-Status anpassen
+* PATCH /api/dashboard/:projectId/template-phase/:phase/status - Template-Phase --> Ändert nur den **STATUS** (Zustand) einer Phase
 * POST /api/dashboard/:projectId/evaluations - Evaluierung
