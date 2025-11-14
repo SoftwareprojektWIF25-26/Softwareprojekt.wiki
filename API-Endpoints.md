@@ -3,8 +3,8 @@
 ## Startpage (3 Endpunkte): Hauptseite laden und alle Projekte anzeigen bzw. auflisten
 
 * GET /api/startpage - Projektliste mit Filtern
-* GET /api/startpage/statistics - Statistiken
-* GET /api/startpage/recent-projects - Zuletzt bearbeitet
+* GET /api/startpage/statistics - Statistiken --> Use Case: Dashboard-Widget das zeigt "5 von 10 Projekten in Bearbeitung"
+* GET /api/startpage/recent-projects - Zuletzt bearbeitet --> Use Case: Zeigt die 5 zuletzt bearbeiteten Projekte
 
 ## Dashboard (6 Endpunkte):
 
